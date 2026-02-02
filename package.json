@@ -1,0 +1,14 @@
+{
+  "name": "radio-metadata-api",
+  "version": "1.0.0",
+  "description": "Serverless API to fetch radio station metadata",
+  "main": "api/metadata.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["radio", "metadata", "icecast", "shoutcast"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
